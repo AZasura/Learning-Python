@@ -1,0 +1,10 @@
+item = input("Item: ")
+price = float(input("Price: "))
+qty = int(input("Quantity: "))
+total = price * qty
+print("=====RECEIPT=====")
+print("Item:", item)    
+print("Price:", price)  
+print("Quantity:", qty) 
+print("Total:", total)  
+print("=================")
