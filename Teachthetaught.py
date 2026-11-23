@@ -19,3 +19,9 @@ print(type(x))
 print(type(y))
 print(type(z))
 print("Welcome")
+
+print("===Using if's and comprisons===")
+age = int(input("Enter your age: "))
+if age >= 13:
+    print("Welcome to the teenager's group")
+    print("We have been waiting for you")
