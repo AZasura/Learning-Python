@@ -19,6 +19,4 @@ elif Scores >= 45:
     print("Grade C")
 else:
     Scores <= 44
-    print("Failure")
-
-      
+    print("Failure")      
