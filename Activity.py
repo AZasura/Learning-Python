@@ -20,3 +20,9 @@ if x >= 1 and x <= 20:
     print("In Ranges from 1 to 20.")
 else:
     print("No access.")
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+if not a > b:
+    print("b is greater than a ")
+    print(f"{b}is much greater compared to {a}")
