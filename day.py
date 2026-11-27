@@ -42,4 +42,3 @@ if age >= 18:
     print("You need a license")
 else:
   print("You are too young to drive")
-
