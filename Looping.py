@@ -26,3 +26,9 @@ for x in range(0,21):
     if x % 2 == 0:
       count = count + 1
 print("Numbers:", count)
+
+year = int(input("Year old (1-90): "))
+while year < 1 or year > 90:
+    print("Not valid, try again")
+    year = int(input("Year old (1-90): "))
+print("Year saved as: ",year,"years")
