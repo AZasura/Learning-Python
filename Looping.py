@@ -21,7 +21,7 @@ for i in range(1,16):
     total = total + i
 print("Sumation:", total)
 
-count = 5
+count = 0
 for x in range(0,21):
     if x % 2 == 0:
       count = count + 1
