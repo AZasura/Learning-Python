@@ -31,6 +31,6 @@ a = float(input("First number"))
 b = float(input("Second number"))
 print(a + b)
 
-name = input("Enter your name")
-age = input("Enter your age")
+name = input("Enter your name:")
+age = input("Enter your age:")
 print(f"{name},next year you will be {int(age)+1} years old")
